@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Verifier</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Age Verifier</h1>
+    </header>
+    <section>
+      <div>Year of Birth: <input id="birth-year" type="number" /></div>
+      <div id="gender">
+        Gender:
+        <input type="radio" name="gender" id="male" value="male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female" />
+        <label for="female">Female</label>
+      </div>
+      <div class="verify-button"><button id="verify-button">Verify Now!</button></div>
+      <div id="msg">message output</div>
+      <div><img id="img" src="imgs/babygirl.jpg" alt="" /></div>
+    </section>
+    <footer id="footer">&copy; CursoemVideo</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
